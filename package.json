@@ -20,6 +20,7 @@
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^4.3.4",
     "oxlint": "^1.97.0",
+    "rollup": "npm:@rollup/wasm-node@^4.35.0",
     "typescript": "~7.0.2",
     "vite": "^6.2.0"
   }
