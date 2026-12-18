@@ -1,5 +1,4 @@
 import React from 'react';
-import { Battery, Wifi } from 'lucide-react';
 
 interface AppShellProps {
   children: React.ReactNode;
@@ -15,16 +14,7 @@ export const AppShell: React.FC<AppShellProps> = ({ children }) => {
       <a className="skip-link" href="#main-content">
         Preskočiť na hlavný obsah
       </a>
-      <div className="app-shell">
-        <div className="status-bar" aria-hidden="true">
-          <span className="status-bar__time">9:41</span>
-          <div className="status-bar__icons">
-            <Wifi size={16} strokeWidth={2.2} />
-            <Battery size={18} strokeWidth={2.2} />
-          </div>
-        </div>
-        {children}
-      </div>
+      <div className="app-shell">{children}</div>
     </div>
   );
 };
