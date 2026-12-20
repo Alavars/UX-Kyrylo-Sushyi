@@ -37,7 +37,7 @@ Požiadavky: **Node.js** (odporúčaná verzia 18+) a **npm**.
 
 ## Videoprezentácia finálneho prototypu
 
-- **Odkaz na video (YouTube – Unlisted, max. 3 min):** `[DOPLNIŤ ODKAZ NA VIDEO]`
+- **Odkaz na video (YouTube – Unlisted, max. 3 min):** https://youtu.be/tUVZtOsXRO8
 - Video obsahuje ukážku hlavného scenára (**PP01**: aktivácia vzdialeného čakania, live stav radu, mapa trasy, výzva na presun a potvrdenie príchodu), problémového scenára (**PP02**: upozornenie na zdržanie lekára, rýchly výber termínu alebo výber iného dňa, potvrdenie zmeny) a responzívneho správania na mobilnom aj desktopovom zobrazení.
 
 ---
